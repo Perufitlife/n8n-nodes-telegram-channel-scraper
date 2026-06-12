@@ -1,0 +1,40 @@
+{
+	"node": "n8n-nodes-telegram-channel-scraper",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Marketing & Content",
+		"Analytics",
+		"Data & Storage"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.apify.com/platform/integrations/n8n"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.apify.com/"
+			}
+		]
+	},
+	"alias": [
+		"telegram",
+		"channel",
+		"osint",
+		"messages",
+		"social media monitoring",
+		"apify",
+		"actor",
+		"serp",
+		"llm",
+		"ai agent",
+		"scrape",
+		"crawler",
+		"web",
+		"dataset",
+		"search",
+		"data extraction"
+	]
+}
